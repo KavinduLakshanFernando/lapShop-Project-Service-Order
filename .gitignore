@@ -1,0 +1,27 @@
+# Maven
+**/target/
+.mvn/wrapper/maven-wrapper.jar
+target/
+*.class
+.idea/
+*.iml
+*.json
+# IntelliJ / Eclipse
+
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local runtime data
+data/
+logs/
+
+# Secrets (never commit real keys)
+**/*service-account*.json
+**/*credentials*.json
+config.bat
+node_modules
